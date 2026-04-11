@@ -1,11 +1,11 @@
-# 🧬 Safe-OmniAMP  
+## 🧬 Safe-OmniAMP Workflow  
 **End-to-end computational pipeline for antimicrobial peptide discovery and safety assessment**
 
 ---
 
 ## 🧬 Workflow
 
-<img width="2173" height="3319" alt="AMP_Pipeline_Workflow" src="https://github.com/user-attachments/assets/2c8ebb35-749c-4654-a73e-d184d98f8d44" />
+<img width="1173" height="1599" alt="AMP_Pipeline_Workflow" src="https://github.com/user-attachments/assets/2c8ebb35-749c-4654-a73e-d184d98f8d44" />
 
 Safe-OmniAMP is an end-to-end computational pipeline for antimicrobial peptide (AMP) discovery and safety assessment from protein sequences. The workflow integrates in silico digestion, redundancy filtering, multi-model AMP prediction, toxicity and hemolysis assessment, and consensus-based selection of safe and novel AMP candidates.
 
