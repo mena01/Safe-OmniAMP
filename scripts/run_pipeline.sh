@@ -23,15 +23,15 @@ format_time() {
 }
 
 # CSV for runtimes
-CSV_FILE="runtime_log_results_ThirdRun.csv"
+CSV_FILE="runtime_log_results.csv"
 echo "file,tool,start_time,end_time,elapsed_Thirds" > "$CSV_FILE"
 
-# Prepare results_ThirdRun folders
-mkdir -p results_ThirdRun/macrel
-mkdir -p results_ThirdRun/hemopi2
-mkdir -p results_ThirdRun/toxinpred3
-mkdir -p results_ThirdRun/toxipep
-mkdir -p results_ThirdRun/amplify
+# Prepare results folders
+mkdir -p results/macrel
+mkdir -p results/hemopi2
+mkdir -p results/toxinpred3
+mkdir -p results/toxipep
+mkdir -p results/amplify
 
 echo "==============================================="
 echo "   STARTING FULL AMP PIPELINE"
@@ -59,7 +59,7 @@ for fasta in "$INPUT_DIR"/*.fasta; do
 
     macrel peptides \
         --fasta "$fasta" \
-        --output "results_ThirdRun/macrel/${base}_macrel" \
+        --output "results/macrel/${base}_macrel" \
         --keep-negatives \
         --force
 
@@ -69,9 +69,9 @@ for fasta in "$INPUT_DIR"/*.fasta; do
     echo "MACREL finished in $(format_time $macrel_time)"
 
     # Rename key output
-    if [ -f "results_ThirdRun/macrel/${base}_macrel/peptides.tsv" ]; then
-        mv "results_ThirdRun/macrel/${base}_macrel/peptides.tsv" \
-           "results_ThirdRun/macrel/${base}_macrel.tsv"
+    if [ -f "results/macrel/${base}_macrel/peptides.tsv" ]; then
+        mv "results/macrel/${base}_macrel/peptides.tsv" \
+           "results/macrel/${base}_macrel.tsv"
     fi
 
     # Log MACREL runtime
@@ -84,7 +84,7 @@ for fasta in "$INPUT_DIR"/*.fasta; do
     hemopi_start=$(date +%s)
     hemopi_start_human=$(date +"%Y-%m-%d %H:%M:%S")
 
-    mkdir -p results_ThirdRun/hemopi2
+    mkdir -p results/hemopi2
 
     hemopi2_classification \
         -i "$fasta" \
@@ -93,7 +93,7 @@ for fasta in "$INPUT_DIR"/*.fasta; do
         -m 4 \
         -t 0.55 \
         -d 2 \
-        -wd results_ThirdRun/hemopi2
+        -wd results/hemopi2
 
     hemopi_end=$(date +%s)
     hemopi_end_human=$(date +"%Y-%m-%d %H:%M:%S")
@@ -111,7 +111,7 @@ for fasta in "$INPUT_DIR"/*.fasta; do
 
     toxinpred3 \
         -i "$fasta" \
-        -o "results_ThirdRun/toxinpred3/${base}_toxinpred3.csv" \
+        -o "results/toxinpred3/${base}_toxinpred3.csv" \
         -d 2
 
     toxinpred_end=$(date +%s)
@@ -128,7 +128,7 @@ for fasta in "$INPUT_DIR"/*.fasta; do
     toxipep_start=$(date +%s)
     toxipep_start_human=$(date +"%Y-%m-%d %H:%M:%S")
 
-    OUT_DIR="results_ThirdRun/toxipep"
+    OUT_DIR="results/toxipep"
     mkdir -p "$OUT_DIR"
 
     fasta_abs=$(realpath "$fasta")
@@ -153,15 +153,15 @@ for fasta in "$INPUT_DIR"/*.fasta; do
     amplify_start=$(date +%s)
     amplify_start_human=$(date +"%Y-%m-%d %H:%M:%S")
 
-    mkdir -p "results_ThirdRun/amplify/${base}"
+    mkdir -p "results/amplify/${base}"
     AMPlify \
         -s "$fasta" \
-        -od "results_ThirdRun/amplify/${base}" \
+        -od "results/amplify/${base}" \
         -of tsv
 
-    if [ -f "results_ThirdRun/amplify/${base}/predictions.tsv" ]; then
-        mv "results_ThirdRun/amplify/${base}/predictions.tsv" \
-           "results_ThirdRun/amplify/${base}_amplify.tsv"
+    if [ -f "results/amplify/${base}/predictions.tsv" ]; then
+        mv "results/amplify/${base}/predictions.tsv" \
+           "results/amplify/${base}_amplify.tsv"
     fi
 
     amplify_end=$(date +%s)
@@ -187,5 +187,5 @@ pipeline_time=$((pipeline_end - pipeline_start))
 echo "==============================================="
 echo "   ALL TOOLS FINISHED — PIPELINE COMPLETE"
 echo "   Total pipeline runtime: $(format_time $pipeline_time)"
-echo "   Results saved in: results_ThirdRun/"
+echo "   Results saved in: results/"
 echo "==============================================="
