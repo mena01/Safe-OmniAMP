@@ -61,9 +61,8 @@ The pipeline consists of the following steps:
 
 ```text
 Safe-OmniAMP/
-├── data/
-│   └── test_data/
-│       └── small_test.fasta
+├── Data/
+│   └── small_test.fasta
 ├── docker/
 │   ├── Dockerfile
 │   └── README.md
@@ -131,20 +130,20 @@ The image only needs to be rebuilt when the Dockerfile or software dependencies 
 Place one or more FASTA files inside an input directory:
 
 ```text
-data/test_data/
+Data
 └── small_test.fasta
 ```
 
 Create the directory when necessary:
 
 ```bash
-mkdir -p Data/test_data
+mkdir -p Data
 ```
 
 Copy a FASTA file into it:
 
 ```bash
-cp /path/to/input.fasta Data/test_data/
+cp /path/to/input.fasta Data/
 ```
 
 Each input file must use the `.fasta` extension.
@@ -167,19 +166,17 @@ sudo docker run --rm \
   --mount type=bind,src="$PWD",dst=/workspace \
   --workdir /workspace \
   safe-omniamp:1.0 \
-  -c 'bash scripts/run_pipeline.sh Data/test_data'
+  -c 'bash scripts/run_pipeline.sh Data'
 ```
 
 The bind mount makes the repository available inside the container and preserves generated results on the host machine.
-
-> **Important:** Linux paths are case-sensitive. Use `data/test_data`, not `Data/test_data`.
 
 ### 6. Run the included example
 
 The repository includes an example FASTA file in:
 
 ```text
-data/example.fasta
+Data/example.fasta
 ```
 
 To process it, run:
