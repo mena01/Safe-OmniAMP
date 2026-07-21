@@ -138,13 +138,13 @@ data/test_data/
 Create the directory when necessary:
 
 ```bash
-mkdir -p data/test_data
+mkdir -p Data/test_data
 ```
 
 Copy a FASTA file into it:
 
 ```bash
-cp /path/to/input.fasta data/test_data/
+cp /path/to/input.fasta Data/test_data/
 ```
 
 Each input file must use the `.fasta` extension.
@@ -189,7 +189,7 @@ sudo docker run --rm \
   --mount type=bind,src="$PWD",dst=/workspace \
   --workdir /workspace \
   safe-omniamp:1.0 \
-  -c 'bash scripts/run_pipeline.sh data'
+  -c 'bash scripts/run_pipeline.sh Data'
 ```
 
 ### 7. Output files
