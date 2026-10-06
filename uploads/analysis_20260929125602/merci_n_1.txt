@@ -1,0 +1,504 @@
+MOTIF:  S K I K
+******
+0 positive sequences contain the motif
+
+MOTIF:  A K D
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K I K K
+******
+0 positive sequences contain the motif
+
+MOTIF:  D L A
+******
+0 positive sequences contain the motif
+
+MOTIF:  H V Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  I N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  K I N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  N K L
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K I N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K I N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  I N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  K I N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  N H V
+******
+0 positive sequences contain the motif
+
+MOTIF:  N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  N N H
+******
+0 positive sequences contain the motif
+
+MOTIF:  N N H V
+******
+0 positive sequences contain the motif
+
+MOTIF:  F Q G
+******
+0 positive sequences contain the motif
+
+MOTIF:  H R K
+******
+0 positive sequences contain the motif
+
+MOTIF:  I N N H
+******
+0 positive sequences contain the motif
+
+MOTIF:  I N N H V
+******
+0 positive sequences contain the motif
+
+MOTIF:  K D L A
+******
+0 positive sequences contain the motif
+
+MOTIF:  K H I I
+******
+0 positive sequences contain the motif
+
+MOTIF:  K H I I K
+******
+0 positive sequences contain the motif
+
+MOTIF:  K K I I A
+******
+0 positive sequences contain the motif
+
+MOTIF:  K L I N N
+******
+0 positive sequences contain the motif
+
+MOTIF:  K L I N N H
+******
+0 positive sequences contain the motif
+
+MOTIF:  K L I N N H V
+******
+0 positive sequences contain the motif
+
+MOTIF:  L I N N
+******
+0 positive sequences contain the motif
+
+MOTIF:  L I N N H
+******
+0 positive sequences contain the motif
+
+MOTIF:  L I N N H V
+******
+0 positive sequences contain the motif
+
+MOTIF:  N H V Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  N N H V Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  R I K T
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K I K K L
+******
+0 positive sequences contain the motif
+
+MOTIF:  T W Y
+******
+0 positive sequences contain the motif
+
+MOTIF:  V A K G V
+******
+0 positive sequences contain the motif
+
+MOTIF:  W S K I K
+******
+0 positive sequences contain the motif
+
+MOTIF:  A C K I N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  A C K I N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  A I K L I N N
+******
+0 positive sequences contain the motif
+
+MOTIF:  A I K L I N N H
+******
+0 positive sequences contain the motif
+
+MOTIF:  A I K L I N N H V
+******
+0 positive sequences contain the motif
+
+MOTIF:  E A I
+******
+0 positive sequences contain the motif
+
+MOTIF:  F Q G I
+******
+0 positive sequences contain the motif
+
+MOTIF:  F Q G I H
+******
+0 positive sequences contain the motif
+
+MOTIF:  F V A C K I N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  F V A C K I N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  G L N
+******
+0 positive sequences contain the motif
+
+MOTIF:  G L N A
+******
+0 positive sequences contain the motif
+
+MOTIF:  H E A
+******
+0 positive sequences contain the motif
+
+MOTIF:  I K L I N N
+******
+0 positive sequences contain the motif
+
+MOTIF:  I K L I N N H
+******
+0 positive sequences contain the motif
+
+MOTIF:  I K L I N N H V
+******
+0 positive sequences contain the motif
+
+MOTIF:  I L K H I
+******
+0 positive sequences contain the motif
+
+MOTIF:  I N N H V Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  K K I I A K
+******
+0 positive sequences contain the motif
+
+MOTIF:  K K L K K I
+******
+0 positive sequences contain the motif
+
+MOTIF:  K K V F Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  K K V F Q G
+******
+0 positive sequences contain the motif
+
+MOTIF:  K L I N N H V Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  K V F Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  K V F Q G
+******
+0 positive sequences contain the motif
+
+MOTIF:  L I N N H V Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  L K H I I
+******
+0 positive sequences contain the motif
+
+MOTIF:  L K H I I K
+******
+0 positive sequences contain the motif
+
+MOTIF:  N K A K
+******
+0 positive sequences contain the motif
+
+MOTIF:  Q G I H
+******
+0 positive sequences contain the motif
+
+MOTIF:  R R F W
+******
+0 positive sequences contain the motif
+
+MOTIF:  V A C K I N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  V A C K I N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  V F Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  V F Q G
+******
+0 positive sequences contain the motif
+
+MOTIF:  W R R F
+******
+0 positive sequences contain the motif
+
+MOTIF:  W R R F W
+******
+0 positive sequences contain the motif
+
+MOTIF:  A I K L I N N H V Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  A L K K V F Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  A L K K V F Q G
+******
+0 positive sequences contain the motif
+
+MOTIF:  E A I K
+******
+0 positive sequences contain the motif
+
+MOTIF:  E A I K L
+******
+0 positive sequences contain the motif
+
+MOTIF:  G I H E
+******
+0 positive sequences contain the motif
+
+MOTIF:  G I H E A
+******
+0 positive sequences contain the motif
+
+MOTIF:  G L N A L
+******
+0 positive sequences contain the motif
+
+MOTIF:  G L N A L K
+******
+0 positive sequences contain the motif
+
+MOTIF:  G L N A L K K
+******
+0 positive sequences contain the motif
+
+MOTIF:  H E A I
+******
+0 positive sequences contain the motif
+
+MOTIF:  H E A I K
+******
+0 positive sequences contain the motif
+
+MOTIF:  H E A I K L
+******
+0 positive sequences contain the motif
+
+MOTIF:  I H E
+******
+0 positive sequences contain the motif
+
+MOTIF:  I H E A
+******
+0 positive sequences contain the motif
+
+MOTIF:  I K L I N N H V Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  I L G K I I
+******
+0 positive sequences contain the motif
+
+MOTIF:  I L G K I I K
+******
+0 positive sequences contain the motif
+
+MOTIF:  I L G K I I K V
+******
+0 positive sequences contain the motif
+
+MOTIF:  I L K H I I
+******
+0 positive sequences contain the motif
+
+MOTIF:  I L K H I I K
+******
+0 positive sequences contain the motif
+
+MOTIF:  K I L G K I
+******
+0 positive sequences contain the motif
+
+MOTIF:  K K I L G K I
+******
+0 positive sequences contain the motif
+
+MOTIF:  K K L K K I I
+******
+0 positive sequences contain the motif
+
+MOTIF:  K K V F Q G I
+******
+0 positive sequences contain the motif
+
+MOTIF:  K K V F Q G I H
+******
+0 positive sequences contain the motif
+
+MOTIF:  K L K K I I
+******
+0 positive sequences contain the motif
+
+MOTIF:  K R I K T
+******
+0 positive sequences contain the motif
+
+MOTIF:  K V F Q G I
+******
+0 positive sequences contain the motif
+
+MOTIF:  K V F Q G I H
+******
+0 positive sequences contain the motif
+
+MOTIF:  L K K V F Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  L K K V F Q G
+******
+0 positive sequences contain the motif
+
+MOTIF:  L N A L
+******
+0 positive sequences contain the motif
+
+MOTIF:  L N A L K
+******
+0 positive sequences contain the motif
+
+MOTIF:  L N A L K K
+******
+0 positive sequences contain the motif
+
+MOTIF:  L T G
+******
+0 positive sequences contain the motif
+
+MOTIF:  N A L K
+******
+0 positive sequences contain the motif
+
+MOTIF:  N A L K K
+******
+0 positive sequences contain the motif
+
+MOTIF:  R T W Y
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K I K K L L
+******
+0 positive sequences contain the motif
+
+MOTIF:  T K G
+******
+0 positive sequences contain the motif
+
+MOTIF:  T W Y R
+******
+0 positive sequences contain the motif
+
+MOTIF:  T W Y R K
+******
+0 positive sequences contain the motif
+
+MOTIF:  T W Y R K A
+******
+0 positive sequences contain the motif
+
+MOTIF:  V F Q G I
+******
+0 positive sequences contain the motif
+
+MOTIF:  V F Q G I H
+******
+0 positive sequences contain the motif
+
+MOTIF:  V N K L
+******
+0 positive sequences contain the motif
+
+MOTIF:  W K K I L G K I
+******
+0 positive sequences contain the motif
+
+MOTIF:  W Y R
+******
+0 positive sequences contain the motif
+
+MOTIF:  W Y R K
+******
+0 positive sequences contain the motif
+
+MOTIF:  W Y R K A
+******
+0 positive sequences contain the motif
+
+MOTIF:  Y R K A
+******
+0 positive sequences contain the motif
+

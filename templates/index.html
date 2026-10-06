@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeOmniAMP - Peptide Safety Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-shield-virus"></i> SafeOmniAMP</h1>
+            <p>Comprehensive Peptide Safety Analysis Platform</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="upload-section">
+            <div class="upload-box">
+                <input type="file" id="fastaFile" accept=".fasta,.fa,.txt">
+                <label for="fastaFile">Upload FASTA File</label>
+                <span id="fileName">No file selected</span>
+            </div>
+
+            <div class="orSeparator">
+                <span>OR</span>
+            </div>
+
+            <div class="sequence-input">
+                <textarea id="sequenceInput" placeholder="Enter peptide sequence (FASTA format or raw sequence)..."></textarea>
+            </div>
+
+            <div class="analyze-btn">
+                <button onclick="analyzeSequence()">
+                    <i class="fas fa-chart-analysis"></i> Analyze
+                </button>
+            </div>
+        </div>
+
+        <div id="loading" class="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Analyzing sequences...</p>
+        </div>
+
+        <div id="results" class="results-section" style="display: none;">
+            <h2>Analysis Results</h2>
+            
+            <div class="overall-summary">
+                <div class="summary-card safe">
+                    <h3>Safe Peptides</h3>
+                    <div class="summary-number" id="safeCount">0</div>
+                </div>
+                <div class="summary-card conditional">
+                    <h3>Conditionally Safe</h3>
+                    <div class="summary-number" id="conditionalCount">0</div>
+                </div>
+                <div class="summary-card unsafe">
+                    <h3>Not Safe</h3>
+                    <div class="summary-number" id="unsafeCount">0</div>
+                </div>
+                <div class="summary-card total">
+                    <h3>Total Unique Peptides</h3>
+                    <div class="summary-number" id="totalCount">0</div>
+                </div>
+            </div>
+
+            <div class="intersection-section">
+                <h3><i class="fas fa-network-wired"></i> Peptide Intersection Analysis</h3>
+                <div class="venn-chart">
+                    <svg id="vennDiagram" viewBox="0 0 300 300" width="300" height="300"></svg>
+                </div>
+                <p class="venn-caption">Overlap of safety predictions across tools</p>
+            </div>
+
+            <div class="tools-section">
+                <h3><i class="fas fa-microscope"></i> Tool-Specific Analysis</h3>
+                <div class="tools-grid" id="toolsGrid">
+                    <!-- Tool cards will be inserted here -->
+                </div>
+            </div>
+
+            <div class="peptide-section">
+                <h3><i class="fas fa-list-ul"></i> Detailed Peptide Analysis</h3>
+                <div class="peptide-list" id="peptideList">
+                    <!-- Peptide cards will be inserted here -->
+                </div>
+            </div>
+
+            <div class="download-section">
+                <button onclick="downloadResults()">
+                    <i class="fas fa-download"></i> Download Results (JSON)
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="safeomni-footer">
+        <div class="footer-container">
+            <section class="project-side">
+                <h2 class="project-title">SafeOmniAMP</h2>
+                <div class="project-subtitle">Peptide Safety Analysis Platform</div>
+                <p class="project-description">
+                    Integrated computational analysis of antimicrobial activity,
+                    toxicity and hemolytic potential for peptide safety assessment.
+                </p>
+                <div class="logo-grid">
+                    <div class="logo-card">
+                        <img src="{{ url_for('static', filename='images/ciimar_logo_sem_fundo_0.png') }}" alt="CIIMAR">
+                    </div>
+                    <div class="logo-card">
+                        <img src="{{ url_for('static', filename='images/logo_iculture.png') }}" alt="iCulture">
+                    </div>
+                    <div class="logo-card">
+                        <img src="{{ url_for('static', filename='images/university-of-porto-logo-png_seeklogo-403978.png') }}" alt="University of Porto">
+                    </div>
+                    <div class="logo-card">
+                        <img src="{{ url_for('static', filename='images/20240411233854_file_AUN.jpeg') }}" alt="Assiut University">
+                    </div>
+                    <div class="logo-card">
+                        <img src="{{ url_for('static', filename='images/2022_FCT_Logo_A_horizontal_preto_sz.png') }}" alt="Fundação para a Ciência e a Tecnologia (FCT)">
+                    </div>
+                </div>
+            </section>
+            <section class="researcher-side">
+                <h3 class="researcher-name">Mena Khalaf</h3>
+                <div class="researcher-role">PhD Researcher</div>
+                <div class="personal-links">
+                    <a href="mailto:mkhalaf@ciimar.up.pt">✉ Email</a>
+                    <span class="link-separator">·</span>
+                    <a href="https://www.linkedin.com/in/mena-khalaf-66a0bb193/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <span class="link-separator">·</span>
+                    <a href="https://www.ciimar.up.pt/members/mena-nagy-adly-khalaf/" target="_blank" rel="noopener noreferrer">CIIMAR Profile</a>
+                </div>
+                <p class="affiliation">
+                    <strong>CIIMAR</strong><br>
+                    Interdisciplinary Centre of Marine and Environmental Research<br>
+                    University of Porto
+                </p>
+            </section>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

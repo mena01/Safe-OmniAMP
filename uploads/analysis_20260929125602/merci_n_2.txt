@@ -1,0 +1,2120 @@
+MOTIF:  aliphatic neutral K aliphatic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K aliphatic K basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K aliphatic basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K aliphatic K basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K aliphatic basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K aliphatic K K
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K aliphatic basic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  L neutral basic aliphatic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  L neutral basic aliphatic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral basic I K basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral basic I K K
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral basic I basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral basic I basic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic neutral basic aliphatic K basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic neutral basic aliphatic basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K I K basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K I K K
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K I basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K I basic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K aliphatic K K
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K aliphatic basic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  S basic I K basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S basic I K K
+******
+0 positive sequences contain the motif
+
+MOTIF:  S basic I basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S basic I basic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  S basic aliphatic K K
+******
+0 positive sequences contain the motif
+
+MOTIF:  S basic aliphatic basic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K I K basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K I K K
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K I basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K I basic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic basic acidic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  L neutral K aliphatic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  L neutral K aliphatic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic neutral K aliphatic K basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic neutral K aliphatic basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K aliphatic K basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K aliphatic basic basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K basic L K K I
+******
+0 positive sequences contain the motif
+
+MOTIF:  K basic L K basic I
+******
+0 positive sequences contain the motif
+
+MOTIF:  K basic L basic K I
+******
+0 positive sequences contain the motif
+
+MOTIF:  K basic L basic basic I
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic basic L K K I
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic basic L K basic I
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic basic L basic K I
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic basic L basic basic I
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K aliphatic K K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K aliphatic basic K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  R aliphatic basic basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic G neutral aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic R aliphatic basic basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic basic I basic T
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic aliphatic K acidic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic aliphatic basic acidic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic aliphatic K acidic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic aliphatic basic acidic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic neutral basic aliphatic K basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic neutral basic aliphatic basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic K D aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic K acidic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic K acidic L aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic K acidic aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic basic D aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic basic acidic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic basic acidic L aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic basic acidic aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  Y basic K aliphatic aromatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic basic basic aromatic basic basic aromatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K aliphatic K basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K aliphatic basic basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S basic aliphatic K basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S basic aliphatic basic basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral aliphatic aliphatic basic K aliphatic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K aliphatic K basic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K aliphatic basic basic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic K acidic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic K acidic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic K acidic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic basic acidic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic basic acidic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic basic acidic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic K acidic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic K acidic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic K acidic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic basic acidic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic basic acidic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic basic acidic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K basic I basic T
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic K acidic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic K acidic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic K acidic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic basic acidic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic basic acidic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic basic acidic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic G neutral aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic K acidic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic K acidic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic K acidic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic basic acidic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic basic acidic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic basic acidic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic W basic R aromatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic basic E aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  I L G K aliphatic I
+******
+0 positive sequences contain the motif
+
+MOTIF:  I L G K aliphatic I basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  I aliphatic G K aliphatic I
+******
+0 positive sequences contain the motif
+
+MOTIF:  I aliphatic G K aliphatic I basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  L K basic aliphatic basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic L G basic I aliphatic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic L G basic I aliphatic K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic L G basic I aliphatic K aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic neutral K aliphatic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic neutral K aliphatic K basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic neutral K aliphatic basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic K D L
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic K D L aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic basic D L
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic basic D L aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aromatic neutral K I
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic S basic aliphatic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic neutral basic aliphatic K K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic neutral basic aliphatic basic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic basic basic I basic T
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic aromatic basic basic A aromatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic basic basic A aromatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic basic basic W basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K I K K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K I K basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K I basic K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K I basic basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K aliphatic K K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K aliphatic basic K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S basic I K K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S basic I K basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S basic I basic K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S basic I basic basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S basic aliphatic K K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S basic aliphatic basic K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral aliphatic aliphatic K K aliphatic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral aliphatic K G aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral aliphatic K aliphatic aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral aliphatic basic G aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral aliphatic basic aliphatic aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K I K K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K I K basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K I basic K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K I basic basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K aliphatic K K aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K aliphatic K basic aliphatic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K aliphatic basic K aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K aliphatic basic basic aliphatic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral basic I K K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral basic I K basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral basic I basic K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral basic I basic basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral basic aliphatic K basic aliphatic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral basic aliphatic basic basic aliphatic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  R aliphatic basic basic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  R basic L R basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic A K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic A K neutral aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic A basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic A basic neutral aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K I L G K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K I N K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  K I N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  K I N basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  K I N basic Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic G neutral aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic N neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic N K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic N basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic N basic Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic A K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic A K neutral aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic A basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic A basic neutral aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic I N K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic I N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic I N basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic I N basic Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic N K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic N basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic N basic Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic R aliphatic basic basic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic basic L R basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic A K neutral aliphatic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic A basic neutral aliphatic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic aliphatic K D aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic aliphatic K D aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic aliphatic K acidic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic aliphatic K acidic L aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic aliphatic K acidic aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic aliphatic basic D aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic aliphatic basic D aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic aliphatic basic acidic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic aliphatic basic acidic L aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic aliphatic basic acidic aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic basic acidic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  G aliphatic basic acidic aliphatic aliphatic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  I aliphatic neutral basic aliphatic K basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  I aliphatic neutral basic aliphatic basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  I N K Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  I N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  I N K neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  I N K neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  I N basic Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  I N basic Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  I N basic neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  I N basic neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  L aliphatic neutral N basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  L aliphatic neutral N basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  L aliphatic neutral neutral basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  V A G aliphatic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  V A K aliphatic V
+******
+0 positive sequences contain the motif
+
+MOTIF:  V A K aliphatic V aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  V aliphatic aliphatic K aliphatic aliphatic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  V aliphatic aliphatic K aliphatic aliphatic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  V aliphatic aliphatic basic aliphatic aliphatic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic A K neutral aliphatic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic A basic neutral aliphatic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic aliphatic K D aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic aliphatic K D aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic aliphatic K acidic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic aliphatic K acidic L aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic aliphatic K acidic aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic aliphatic basic D aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic aliphatic basic D aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic aliphatic basic acidic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic aliphatic basic acidic L aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic aliphatic basic acidic aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic S basic aliphatic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic neutral N basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic neutral N basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic neutral neutral basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic neutral basic aliphatic K K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic neutral basic aliphatic basic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic K D aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aliphatic basic D aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic W neutral basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic W neutral basic I
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aromatic S K aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aromatic S K I
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic aromatic S basic I
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic S K aliphatic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic S K aliphatic K basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic S K aliphatic basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic S basic aliphatic K basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic S basic aliphatic basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic N K neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic N basic Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic N basic neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic neutral N basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic neutral neutral basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic neutral K aliphatic K K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic neutral K aliphatic basic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic K G aliphatic A K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic K G aliphatic A K neutral aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic K G aliphatic A basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic K G aliphatic A basic neutral aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic K aliphatic aliphatic A K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic K aliphatic aliphatic A K neutral aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic K aliphatic aliphatic A basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic K aliphatic aliphatic A basic neutral aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic K basic I basic T
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic basic G aliphatic A K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic basic G aliphatic A K neutral aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic basic G aliphatic A basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  aliphatic basic G aliphatic A basic neutral aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K I N K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K I N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K I N K Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K I N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K I N K neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K I N K neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K I N basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K I N basic Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K I N basic Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K I N basic Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K I N basic neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K I N basic neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K aliphatic N K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K aliphatic N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K aliphatic N K Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K aliphatic N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K aliphatic N K neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K aliphatic N K neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K aliphatic N basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K aliphatic N basic Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K aliphatic N basic Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K aliphatic N basic Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K aliphatic N basic neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  C K aliphatic N basic neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic I N K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic I N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic I N K Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic I N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic I N K neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic I N K neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic I N basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic I N basic Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic I N basic Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic I N basic Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic I N basic neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic I N basic neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic aliphatic N K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic aliphatic N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic aliphatic N K Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic aliphatic N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic aliphatic N K neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic aliphatic N K neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic aliphatic N basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic aliphatic N basic Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic aliphatic N basic Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic aliphatic N basic Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic aliphatic N basic neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  C basic aliphatic N basic neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K I N K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K I N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K I N K Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K I N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K I N K neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K I N K neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K I N basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K I N basic Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K I N basic Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K I N basic Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K I N basic neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K I N basic neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K aliphatic N K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K aliphatic N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K aliphatic N K Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K aliphatic N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K aliphatic N K neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K aliphatic N K neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K aliphatic N basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K aliphatic N basic Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K aliphatic N basic Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K aliphatic N basic Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K aliphatic N basic neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur K aliphatic N basic neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic I N K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic I N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic I N K Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic I N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic I N K neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic I N K neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic I N basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic I N basic Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic I N basic Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic I N basic Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic I N basic neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic I N basic neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic aliphatic N K neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic aliphatic N K Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic aliphatic N K Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic aliphatic N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic aliphatic N K neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic aliphatic N K neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic aliphatic N basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic aliphatic N basic Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic aliphatic N basic Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic aliphatic N basic Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic aliphatic N basic neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  sulfur basic aliphatic N basic neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  Y R K aliphatic aromatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  W aromatic basic K A aromatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  W aromatic basic basic A aromatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  W neutral basic I basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  W neutral basic I K
+******
+0 positive sequences contain the motif
+
+MOTIF:  W neutral basic aliphatic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  W neutral basic aliphatic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  W basic W basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  W basic aromatic basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic aromatic basic K A aromatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic aromatic basic basic A aromatic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic aromatic basic basic A aromatic basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic S K aliphatic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic S K aliphatic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic S basic aliphatic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic S basic aliphatic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic neutral basic I basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic neutral basic I K
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic basic V aliphatic G
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic basic V aliphatic G basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic basic W basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic basic aromatic basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic basic K A aromatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic basic basic A aromatic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic basic basic A aromatic basic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  aromatic basic basic aromatic basic basic F
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K aliphatic K basic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S K aliphatic basic basic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S basic aliphatic K basic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  S basic aliphatic basic basic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral aliphatic aliphatic neutral G
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral aliphatic K G aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral aliphatic K G aliphatic aliphatic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral aliphatic K G aliphatic aliphatic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral aliphatic K aliphatic aliphatic A basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral aliphatic basic G aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral aliphatic basic G aliphatic aliphatic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral aliphatic basic G aliphatic aliphatic K
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral aliphatic basic aliphatic aliphatic A basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral neutral basic aliphatic Q
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K aliphatic K K aliphatic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral K aliphatic basic K aliphatic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral basic aliphatic K K aliphatic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  neutral basic aliphatic basic K aliphatic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  R I basic neutral aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  R basic aromatic basic basic aromatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic A aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic A K neutral aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic A K neutral aliphatic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic A basic neutral aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic A basic neutral aliphatic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic K D
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic K D aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic K D aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic K D aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic K acidic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic K acidic L aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic K acidic aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic basic D
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic basic D aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic basic D aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic basic D aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic basic acidic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic basic acidic L aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K G aliphatic aliphatic basic acidic aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  K I N K Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  K I N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  K I N K neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  K I N K neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  K I N basic Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  K I N basic Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  K I N basic neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  K I N basic neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic G neutral aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic A K neutral aliphatic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic A basic neutral aliphatic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic K D
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic K D aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic K D aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic K D aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic K acidic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic K acidic L aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic K acidic aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic basic D
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic basic D aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic basic D aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic basic D aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic basic acidic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic basic acidic L aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic aliphatic aliphatic basic acidic aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic N K Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic N K neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic N K neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic N basic Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic N basic Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic N basic neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  K aliphatic N basic neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  K K I I aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K K aliphatic I A
+******
+0 positive sequences contain the motif
+
+MOTIF:  K basic I I aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  K basic aliphatic I A
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic A aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic A K neutral aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic A K neutral aliphatic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic A basic neutral aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic A basic neutral aliphatic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic K D
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic K D aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic K D aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic K D aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic K acidic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic K acidic L aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic K acidic aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic basic D
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic basic D aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic basic D aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic basic D aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic basic acidic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic basic acidic L aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic G aliphatic aliphatic basic acidic aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic I N K Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic I N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic I N K neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic I N K neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic I N basic Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic I N basic Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic I N basic neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic I N basic neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic L basic basic basic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic A K neutral aliphatic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic A basic neutral aliphatic aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic K D
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic K D aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic K D aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic K D aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic K acidic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic K acidic L aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic K acidic aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic basic D
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic basic D aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic basic D aliphatic aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic basic D aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic basic acidic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic basic acidic L aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic aliphatic aliphatic basic acidic aliphatic A
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic N K Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic N K Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic N K neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic N K neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic N basic Q sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic N basic Q C
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic N basic neutral sulfur
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic N basic neutral C
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aliphatic basic R K
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic aromatic basic basic W
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic acidic aliphatic aliphatic K L
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic acidic aliphatic aliphatic basic L
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic R I basic neutral
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic R aliphatic basic R
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic K I I aliphatic
+******
+0 positive sequences contain the motif
+
+MOTIF:  basic K aliphatic I A
+******
+0 positive sequences contain the motif
+

@@ -1,0 +1,290 @@
+let currentResults = null;
+
+document.getElementById('fastaFile').addEventListener('change', function(e) {
+    const file = e.target.files[0];
+    if (file) {
+        document.getElementById('fileName').textContent = file.name;
+    }
+});
+
+async function analyzeSequence() {
+    const fileInput = document.getElementById('fastaFile');
+    const sequenceInput = document.getElementById('sequenceInput').value.trim();
+    
+    if (!fileInput.files.length && !sequenceInput) {
+        alert('Please upload a file or enter a sequence');
+        return;
+    }
+
+    const loading = document.getElementById('loading');
+    const results = document.getElementById('results');
+    
+    loading.style.display = 'block';
+    results.style.display = 'none';
+
+    let content = sequenceInput;
+
+    if (fileInput.files.length) {
+        content = await readFile(fileInput.files[0]);
+    }
+
+    try {
+        const isFileUpload = fileInput.files.length > 0;
+        const payload = isFileUpload ? { file_content: content } : { sequence: content };
+        
+        const response = await fetch('/analyze', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(payload)
+        });
+
+        const data = await response.json();
+
+        if (response.ok) {
+            currentResults = data;
+            displayResults(data);
+            results.style.display = 'block';
+        } else {
+            alert('Error: ' + data.error);
+        }
+    } catch (error) {
+        alert('Error analyzing sequence: ' + error.message);
+    } finally {
+        loading.style.display = 'none';
+    }
+}
+
+function readFile(file) {
+    return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = (e) => resolve(e.target.result);
+        reader.onerror = reject;
+        reader.readAsText(file);
+    });
+}
+
+function displayResults(data) {
+    const intersection = data.intersection;
+    
+    document.getElementById('safeCount').textContent = intersection.safe_peptides;
+    document.getElementById('conditionalCount').textContent = intersection.conditionally_safe_peptides;
+    document.getElementById('unsafeCount').textContent = intersection.not_safe_peptides;
+    document.getElementById('totalCount').textContent = intersection.total_unique_peptides;
+
+    displayVennDiagram(intersection);
+    displayTools(data.results);
+    displayPeptides(data.results);
+}
+
+function displayVennDiagram(intersection) {
+    const total = intersection.total_unique_peptides;
+    const safe = intersection.safe_peptides;
+    const conditional = intersection.conditionally_safe_peptides;
+    const unsafe = intersection.not_safe_peptides;
+
+    let vennHtml = `
+        <svg id="vennDiagram" viewBox="0 0 300 300" width="300" height="300">
+            <circle cx="100" cy="150" r="80" fill="#4CAF50" opacity="0.6" />
+            <circle cx="200" cy="150" r="80" fill="#FF9800" opacity="0.6" />
+            <circle cx="150" cy="80" r="80" fill="#F44336" opacity="0.6" />
+            
+            <text x="50" y="250" text-anchor="middle" fill="white" font-weight="bold">Safe: ${safe}</text>
+            <text x="250" y="250" text-anchor="middle" fill="white" font-weight="bold">Conditional: ${conditional}</text>
+            <text x="150" y="30" text-anchor="middle" fill="white" font-weight="bold">Unsafe: ${unsafe}</text>
+            
+            <text x="150" y="200" text-anchor="middle" fill="#333" font-size="14" font-weight="bold">
+                Total: ${total} peptides
+            </text>
+        </svg>
+    `;
+
+    document.querySelector('.venn-chart').innerHTML = vennHtml;
+}
+
+function displayTools(results) {
+    let toolsHtml = '';
+    
+    const tools = {
+        'HemoPI2': { name: 'HemoPI2', color: '#9C27B0', icon: 'fa-dna' },
+        'ToxiPep': { name: 'ToxiPep', color: '#E91E63', icon: 'fa-biohazard' },
+        'ToxinPred3': { name: 'ToxinPred3', color: '#FF5722', icon: 'fa-exclamation-triangle' },
+        'MACREL': { name: 'MACREL', color: '#2196F3', icon: 'fa-network-wired' },
+        'AMPlify': { name: 'AMPlify', color: '#009688', icon: 'fa-expand' }
+    };
+
+    const toolStats = {};
+
+    for (const tool in tools) {
+        toolStats[tool] = { safe: 0, unsafe: 0 };
+    }
+
+    results.forEach(result => {
+        for (const peptide in result.peptides) {
+            const analysis = result.peptides[peptide].analysis;
+            for (const tool in analysis) {
+                const toolResult = analysis[tool];
+                if (toolResult && toolResult.safe !== undefined) {
+                    if (toolResult.safe) {
+                        toolStats[tool].safe++;
+                    } else {
+                        toolStats[tool].unsafe++;
+                    }
+                }
+            }
+        }
+    });
+
+    for (const tool in toolStats) {
+        const total = toolStats[tool].safe + toolStats[tool].unsafe;
+        const percentage = total > 0 ? (toolStats[tool].safe / total) * 100 : 0;
+        const status = percentage >= 80 ? 'safe' : (percentage >= 50 ? 'conditionally' : 'unsafe');
+        const color = percentage >= 80 ? '#4CAF50' : (percentage >= 50 ? '#FF9800' : '#F44336');
+
+        toolsHtml += `
+            <div class="tool-card" style="border: 3px solid ${tools[tool].color}">
+                <h4><i class="fas ${tools[tool].icon}"></i> ${tools[tool].name}</h4>
+                <p>Total peptides analyzed: ${total}</p>
+                <p>Safe: ${toolStats[tool].safe} | Unsafe: ${toolStats[tool].unsafe}</p>
+                <div class="status ${status}">${status.toUpperCase()}</div>
+                <p style="font-size: 1.2em; margin-top: 10px;">${percentage.toFixed(1)}% safety rating</p>
+            </div>
+        `;
+    }
+
+    document.getElementById('toolsGrid').innerHTML = toolsHtml;
+}
+
+function displayPeptides(results) {
+    let peptidesHtml = '';
+    
+    const allPeptides = [];
+
+    results.forEach(result => {
+        for (const peptide in result.peptides) {
+            const data = result.peptides[peptide];
+            const avgSafety = data.safety.percentage;
+            
+            allPeptides.push({
+                sequence: peptide,
+                safety: data.safety.safety,
+                avgSafety: avgSafety,
+                safeTools: data.safety.safe_tools,
+                unsafeTools: data.safety.unsafe_tools,
+                analysis: data.analysis,
+                occurrences: data.safety.percentage >= 50 ? 'High' : 'Low',
+                sequences: data.safety.safe_tools.join(', ')
+            });
+        }
+    });
+
+    allPeptides.sort((a, b) => b.avgSafety - a.avgSafety);
+
+    allPeptides.slice(0, 20).forEach(data => {
+        const cardClass = data.safety === 'SAFE' ? 'safe' : (data.safety === 'CONDITIONALLY SAFE' ? 'conditionally' : 'unsafe');
+        
+        let toolsHtml = '';
+        
+        // Display results for each tool
+        if (data.analysis) {
+            const analysis = data.analysis;
+            const toolsOrder = ['HemoPI2', 'AMPlify', 'ToxiPep', 'ToxinPred3', 'MACREL'];
+            
+            for (const tool of toolsOrder) {
+                if (analysis[tool]) {
+                    const result = analysis[tool];
+                    let reasonDisplay = '';
+                    
+                    if (tool === 'HemoPI2') {
+                        const hemoProb = result.hemo_probability || 0;
+                        const nonHemoProb = result.non_hemo_probability || (1 - hemoProb);
+                        const hemoPct = hemoProb * 100;
+                        const nonHemoPct = nonHemoProb * 100;
+                        
+                        if (result.safe) {
+                            reasonDisplay = `HemoPI2: <span style="color: #4CAF50">Non-Hemolytic (${nonHemoPct.toFixed(2)}%)</span>, <span style="color: #F44336">Hemolytic (${hemoPct.toFixed(2)}%)</span>`;
+                        } else {
+                            reasonDisplay = `HemoPI2: <span style="color: #F44336">Hemolytic (${hemoPct.toFixed(2)}%)</span>, <span style="color: #4CAF50">Non-Hemolytic (${nonHemoPct.toFixed(2)}%)</span>`;
+                        }
+                    } else if (tool === 'AMPlify') {
+                        const ampProb = result.amp_probability || result.probability || 0;
+                        const nonAmpProb = result.non_amp_probability || (1 - ampProb);
+                        const ampPct = ampProb * 100;
+                        const nonAmpPct = nonAmpProb * 100;
+                        
+                        reasonDisplay = `AMPlify: <span style="color: ${result.safe ? '#4CAF50' : '#F44336'}">Amp (${ampPct.toFixed(2)}%)</span>, <span style="color: ${result.safe ? '#F44336' : '#4CAF50'}">Non-AMP (${nonAmpPct.toFixed(2)}%)</span>`;
+                    } else if (tool === 'ToxiPep') {
+                        const toxProb = Math.abs(result.probability || 0);
+                        const nonToxProb = 1 - toxProb;
+                        const toxPct = toxProb * 100;
+                        const nonToxPct = nonToxProb * 100;
+                        
+                        if (result.safe) {
+                            reasonDisplay = `ToxiPep: <span style="color: #4CAF50">Non-Toxic (${nonToxPct.toFixed(2)}%)</span>, <span style="color: #F44336">Toxic (${toxPct.toFixed(2)}%)</span>`;
+                        } else {
+                            reasonDisplay = `ToxiPep: <span style="color: #F44336">Toxic (${toxPct.toFixed(2)}%)</span>, <span style="color: #4CAF50">Non-Toxic (${nonToxPct.toFixed(2)}%)</span>`;
+                        }
+                    } else if (tool === 'ToxinPred3') {
+                        const toxinProb = result.toxin_probability || 0;
+                        const nonToxinProb = result.non_toxin_probability || (1 - toxinProb);
+                        const toxinPct = toxinProb * 100;
+                        const nonToxinPct = nonToxinProb * 100;
+                        
+                        if (result.safe) {
+                            reasonDisplay = `ToxinPred3: <span style="color: #4CAF50">Non-Toxic (${nonToxinPct.toFixed(2)}%)</span>, <span style="color: #F44336">Toxic (${toxinPct.toFixed(2)}%)</span>`;
+                        } else {
+                            reasonDisplay = `ToxinPred3: <span style="color: #F44336">Toxic (${toxinPct.toFixed(2)}%)</span>, <span style="color: #4CAF50">Non-Toxic (${nonToxinPct.toFixed(2)}%)</span>`;
+                        }
+                    } else if (tool === 'MACREL') {
+                        const ampProb = result.amp_probability || 0;
+                        const nonAmpProb = result.non_amp_probability || (1 - ampProb);
+                        const hemoProb = result.hemo_probability || 0;
+                        const nonHemoProb = result.non_hemo_probability || (1 - hemoProb);
+                        const ampPct = ampProb * 100;
+                        const nonAmpPct = nonAmpProb * 100;
+                        const hemoPct = hemoProb * 100;
+                        const nonHemoPct = nonHemoProb * 100;
+                        
+                        reasonDisplay = `MACREL: <span style="color: ${result.safe ? '#4CAF50' : '#F44336'}">Amp (${ampPct.toFixed(2)}%)</span>, <span style="color: ${result.safe ? '#F44336' : '#4CAF50'}">Non-Amp (${nonAmpPct.toFixed(2)}%)</span>, <span style="color: ${result.safe ? '#4CAF50' : '#F44336'}">Hemolytic (${hemoPct.toFixed(2)}%)</span>, <span style="color: ${result.safe ? '#4CAF50' : '#F44336'}">Non-Hemolytic (${nonHemoPct.toFixed(2)}%)</span>`;
+                    }
+                    
+                    toolsHtml += `<div style="margin-bottom: 5px; font-size: 0.9em;"><span style="font-weight: 600;">${tool}:</span> ${reasonDisplay}</div>`;
+                }
+            }
+        }
+
+        peptidesHtml += `
+            <div class="peptide-card ${cardClass}">
+                <h4>
+                    <span class="sequence">${data.sequence}</span>
+                    <span class="safety ${cardClass}">${data.safety}</span>
+                </h4>
+                <div class="tools">
+                    ${toolsHtml}
+                </div>
+                <p style="margin-top: 10px; color: #888; font-size: 0.9em;">
+                    Occurrences: ${data.occurrences} | Safety Score: ${data.avgSafety.toFixed(1)}%
+                </p>
+            </div>
+        `;
+    });
+
+    document.getElementById('peptideList').innerHTML = peptidesHtml;
+}
+
+function downloadResults() {
+    if (!currentResults) return;
+
+    const dataStr = JSON.stringify(currentResults, null, 2);
+    const blob = new Blob([dataStr], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'safeomniamp_results.json';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+}

@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SafeOmniAMP Footer</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    background: #ffffff;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+
+.safeomni-footer {
+    background: linear-gradient(120deg, #596bd8 0%, #7555bf 100%);
+    color: #ffffff;
+    padding: 34px 24px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 60% 40%;
+    align-items: center;
+}
+
+/* =========================
+   LEFT — PROJECT
+   ========================= */
+
+.project-side {
+    padding-right: 52px;
+}
+
+.project-title {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: .2px;
+}
+
+.project-subtitle {
+    margin: 5px 0 18px;
+    font-size: 14px;
+    color: rgba(255,255,255,.84);
+}
+
+.project-description {
+    max-width: 590px;
+    margin: 0 0 20px;
+
+    font-size: 13px;
+    line-height: 1.55;
+    color: rgba(255,255,255,.80);
+}
+
+/* =========================
+   LOGOS
+   ========================= */
+
+.logo-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+
+    max-width: 720px;
+}
+
+.logo-card {
+    height: 82px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+    border-radius: 7px;
+
+    padding: 10px 12px;
+
+    border: 1px solid rgba(255,255,255,.40);
+}
+
+.logo-card img {
+    display: block;
+
+    width: auto;
+    height: auto;
+
+    max-width: 100%;
+    max-height: 61px;
+
+    object-fit: contain;
+}
+
+/* =========================
+   RIGHT — RESEARCHER
+   ========================= */
+
+.researcher-side {
+    border-left: 1px solid rgba(255,255,255,.28);
+    padding-left: 48px;
+}
+
+.researcher-name {
+    margin: 0 0 3px;
+
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.researcher-role {
+    margin-bottom: 12px;
+
+    font-size: 14px;
+    color: rgba(255,255,255,.82);
+}
+
+/* =========================
+   SMALL LINKS
+   ========================= */
+
+.personal-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+
+    margin-bottom: 17px;
+
+    font-size: 12.5px;
+}
+
+.personal-links a {
+    color: #ffffff;
+    text-decoration: none;
+
+    border-bottom: 1px solid rgba(255,255,255,.40);
+
+    padding-bottom: 1px;
+}
+
+.personal-links a:hover {
+    border-bottom-color: #ffffff;
+}
+
+.link-separator {
+    color: rgba(255,255,255,.45);
+}
+
+/* =========================
+   AFFILIATION
+   ========================= */
+
+.affiliation {
+    margin: 0;
+
+    font-size: 13px;
+    line-height: 1.6;
+
+    color: rgba(255,255,255,.84);
+}
+
+.affiliation strong {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 950px) {
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .project-side {
+        padding-right: 0;
+        padding-bottom: 28px;
+    }
+
+    .researcher-side {
+        border-left: 0;
+        border-top: 1px solid rgba(255,255,255,.25);
+
+        padding-left: 0;
+        padding-top: 26px;
+    }
+
+    .logo-grid {
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 620px;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .safeomni-footer {
+        padding: 28px 18px;
+    }
+
+    .project-title {
+        font-size: 21px;
+    }
+
+    .logo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .logo-card {
+        height: 78px;
+    }
+
+    .logo-card img {
+        max-height: 56px;
+    }
+
+    .personal-links {
+        gap: 6px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<footer class="safeomni-footer">
+
+    <div class="footer-container">
+
+        <!-- ========================================
+             LEFT SIDE — SAFEOMNIAMP PROJECT
+             ======================================== -->
+
+        <section class="project-side">
+
+            <h2 class="project-title">
+                SafeOmniAMP
+            </h2>
+
+            <div class="project-subtitle">
+                Peptide Safety Analysis Platform
+            </div>
+
+            <p class="project-description">
+                Integrated computational analysis of antimicrobial activity,
+                toxicity and hemolytic potential for peptide safety assessment.
+            </p>
+
+            <div class="logo-grid">
+
+                <!-- CIIMAR -->
+                <div class="logo-card">
+                    <img
+                        src="Logos/ciimar_logo_sem_fundo_0.png"
+                        alt="CIIMAR">
+                </div>
+
+                <!-- iCulture -->
+                <div class="logo-card">
+                    <img
+                        src="Logos/logo_iculture.png"
+                        alt="iCulture">
+                </div>
+
+                <!-- University of Porto -->
+                <div class="logo-card">
+                    <img
+                        src="Logos/university-of-porto-logo-png_seeklogo-403978.png"
+                        alt="University of Porto">
+                </div>
+
+                <!-- Assiut University -->
+                <div class="logo-card">
+                    <img
+                        src="Logos/assuit_university.png"
+                        alt="Assiut University">
+                </div>
+
+                <!-- Fundação para a Ciência e a Tecnologia (FCT) -->
+                <div class="logo-card">
+                    <img
+                        src="Logos/2022_FCT_Logo_A_horizontal_preto_sz.png"
+                        alt="Fundação para a Ciência e a Tecnologia (FCT)">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             RIGHT SIDE — RESEARCHER
+             ======================================== -->
+
+        <section class="researcher-side">
+
+            <h3 class="researcher-name">
+                Mena Khalaf
+            </h3>
+
+            <div class="researcher-role">
+                PhD Researcher
+            </div>
+
+
+            <!-- Small professional links -->
+
+            <div class="personal-links">
+
+                <a href="mailto:mkhalaf@ciimar.up.pt">
+                    ✉ Email
+                </a>
+
+                <span class="link-separator">·</span>
+
+                <!-- Replace YOUR_LINKEDIN_URL with your actual LinkedIn URL -->
+                <a
+                    href="YOUR_LINKEDIN_URL"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+
+                <span class="link-separator">·</span>
+
+                <a
+                    href="https://www.ciimar.up.pt/members/mena-nagy-adly-khalaf/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    CIIMAR Profile
+                </a>
+
+            </div>
+
+
+            <!-- Affiliation -->
+
+            <p class="affiliation">
+
+                <strong>CIIMAR</strong><br>
+
+                Interdisciplinary Centre of Marine and
+                Environmental Research<br>
+
+                University of Porto
+
+            </p>
+
+        </section>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
